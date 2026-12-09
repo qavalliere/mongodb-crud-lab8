@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Список справ</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Список справ</h1>
+    <p id="mode"></p>
+  </header>
+  <section aria-labelledby="form-title">
+    <h2 id="form-title">Нова справа</h2>
+    <form id="task-form">
+      <label>Назва <input name="title" required maxlength="120"></label>
+      <label>Опис <textarea name="description" rows="2"></textarea></label>
+      <div class="fields">
+        <label>Пріоритет <input name="priority" type="number" min="1" max="5"></label>
+        <label>Термін <input name="dueDate" type="date"></label>
+        <label>Батьківська справа <select name="parentTask"></select></label>
+      </div>
+      <button type="submit" id="submit">Створити</button>
+      <button type="button" id="cancel" hidden>Скасувати</button>
+    </form>
+  </section>
+  <section aria-labelledby="list-title">
+    <h2 id="list-title">Справи</h2>
+    <div class="toolbar">
+      <label>Статус <select id="filter">
+        <option value="">Усі</option><option value="pending">Незавершені</option>
+        <option value="completed">Завершені</option>
+      </select></label>
+      <p id="summary"></p>
+    </div>
+    <p role="status" id="message"></p>
+    <ul id="tasks"></ul>
+  </section>
+</main>
+</body>
+</html>

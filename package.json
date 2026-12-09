@@ -1,0 +1,26 @@
+{
+  "name": "lr8",
+  "version": "1.0.0",
+  "description": "Практична робота 8 з MongoDB і Mongoose",
+  "main": "server.js",
+  "scripts": {
+    "test": "node demo.js",
+    "start": "node --env-file-if-exists=.env server.js",
+    "demo": "node demo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.3"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.5.0"
+  }
+}
